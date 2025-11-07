@@ -17,9 +17,7 @@ It demonstrates core concepts of automation logic, including Hysteresis control 
 * **VS Code:** As the development environment.
 
 ## 📸 Screenshot
-
-<img width="401" height="680" alt="image" src="https://github.com/user-attachments/assets/c17d7cd3-ae1c-4c79-8682-390ffa51a4b8" />
-
+<img width="394" height="675" alt="image" src="https://github.com/user-attachments/assets/f950b7a7-2309-4cb4-ac07-f7b013896397" />
 
 ## 🎬 How to Run
 
